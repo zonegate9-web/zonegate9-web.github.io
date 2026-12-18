@@ -1,0 +1,653 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="KRIM ALI — Independent Commercial &amp; Business Development Professional. Strategic Partnerships | International Business | GCC Markets." />
+    <link rel="icon" href="data:," />
+    <title>KRIM ALI — تطوير الأعمال والشراكات الاستراتيجية</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --navy: #0a2540;
+        --navy-2: #0d3055;
+        --blue: #0f5fa8;
+        --blue-bright: #1b7fd4;
+        --sky: #7cc4ee;
+        --bg: #ffffff;
+        --bg-soft: #f2f7fc;
+        --bg-soft-2: #e8f1f9;
+        --ink: #12283d;
+        --ink-soft: #47617a;
+        --line: #d7e5f1;
+        --card: #ffffff;
+        --on-navy: #ffffff;
+        --on-navy-soft: #b9d4ea;
+        --shadow: 0 18px 44px rgba(10, 37, 64, 0.10);
+        --radius: 18px;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #071627;
+          --bg-soft: #0a1f36;
+          --bg-soft-2: #0d2947;
+          --ink: #e9f2fa;
+          --ink-soft: #a9c2d8;
+          --line: #1d3d5c;
+          --card: #0b2239;
+          --shadow: 0 18px 44px rgba(0, 0, 0, 0.35);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        * { transition: none !important; }
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Segoe UI", system-ui, -apple-system, Tahoma, Arial, sans-serif;
+        font-size: 17px;
+        line-height: 1.75;
+        padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+      }
+      [hidden] { display: none !important; }
+      a { color: var(--blue); }
+      .wrap { width: min(1120px, 100% - 40px); margin-inline: auto; }
+
+      /* ---------- Header ---------- */
+      header {
+        position: sticky; top: 0; z-index: 20;
+        background: color-mix(in srgb, var(--bg) 92%, transparent);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--line);
+      }
+      .header-in {
+        display: flex; align-items: center; gap: 18px;
+        min-height: 64px; padding-block: 8px;
+      }
+      .brand {
+        font-weight: 800; font-size: 19px; letter-spacing: 0.14em;
+        color: var(--navy); text-decoration: none; white-space: nowrap;
+        display: inline-flex; align-items: center; min-height: 40px;
+      }
+      @media (prefers-color-scheme: dark) { .brand { color: #ffffff; } }
+      .brand .dot { color: var(--blue-bright); }
+      nav.main { display: flex; gap: 4px; margin-inline-start: auto; }
+      nav.main a {
+        color: var(--ink-soft); text-decoration: none; font-size: 15px; font-weight: 600;
+        padding: 8px 12px; border-radius: 999px; min-height: 40px;
+        display: inline-flex; align-items: center; white-space: nowrap;
+      }
+      nav.main a:hover { color: var(--blue); background: var(--bg-soft); }
+      .lang-toggle {
+        display: inline-flex; border: 1px solid var(--line); border-radius: 999px;
+        padding: 3px; background: var(--bg-soft); flex: none;
+      }
+      .lang-toggle button {
+        border: 0; background: transparent; cursor: pointer;
+        font: inherit; font-size: 14px; font-weight: 700; color: var(--ink-soft);
+        padding: 6px 14px; border-radius: 999px; min-height: 36px; min-width: 44px;
+      }
+      .lang-toggle button[aria-pressed="true"] { background: var(--blue); color: #fff; }
+
+      /* ---------- Hero ---------- */
+      .hero {
+        position: relative; overflow: hidden;
+        background:
+          radial-gradient(720px 420px at 88% -10%, rgba(27, 127, 212, 0.45), transparent 62%),
+          radial-gradient(560px 380px at -8% 112%, rgba(27, 127, 212, 0.30), transparent 60%),
+          linear-gradient(135deg, var(--navy) 0%, var(--navy-2) 58%, #10406e 100%);
+        color: var(--on-navy);
+      }
+      .hero::before {
+        content: ""; position: absolute; inset: 0;
+        background:
+          repeating-linear-gradient(to right, rgba(255,255,255,0.045) 0 1px, transparent 1px 72px),
+          repeating-linear-gradient(to bottom, rgba(255,255,255,0.045) 0 1px, transparent 1px 72px);
+        pointer-events: none;
+      }
+      .hero::after {
+        content: ""; position: absolute;
+        width: 520px; height: 520px; border-radius: 50%;
+        border: 1px solid rgba(124, 196, 238, 0.35);
+        box-shadow: 0 0 0 56px rgba(124, 196, 238, 0.05), 0 0 0 128px rgba(124, 196, 238, 0.035);
+        inset-inline-end: -190px; top: -230px; pointer-events: none;
+      }
+      .hero-in { position: relative; z-index: 1; padding: 84px 0 78px; }
+      .hero .focus-line {
+        display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center;
+        color: var(--sky); font-weight: 700; font-size: 15px; margin: 0 0 22px;
+      }
+      .hero .focus-line .sep { color: rgba(124,196,238,0.55); font-weight: 400; }
+      html[dir="ltr"] .hero .focus-line { letter-spacing: 0.06em; text-transform: uppercase; font-size: 13.5px; }
+      .hero h1 {
+        margin: 0; font-size: clamp(52px, 9vw, 92px); line-height: 1.04;
+        font-weight: 800; letter-spacing: 0.05em;
+      }
+      .hero .role {
+        margin: 20px 0 0; font-size: clamp(21px, 3.4vw, 30px);
+        font-weight: 600; line-height: 1.5; max-width: 34ch;
+      }
+      .hero .cta-row { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 40px; }
+      .btn {
+        display: inline-flex; align-items: center; justify-content: center;
+        min-height: 50px; padding: 12px 30px; border-radius: 999px;
+        font-weight: 700; font-size: 16px; text-decoration: none;
+        transition: background 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+      }
+      .btn-solid { background: var(--blue-bright); color: #fff; border: 1px solid var(--blue-bright); }
+      .btn-solid:hover { background: #2b8fe0; border-color: #2b8fe0; }
+      .btn-ghost { background: transparent; color: #fff; border: 1px solid rgba(255,255,255,0.45); }
+      .btn-ghost:hover { border-color: #fff; background: rgba(255,255,255,0.08); }
+
+      /* ---------- Sections ---------- */
+      section { padding: 72px 0; }
+      section.soft { background: var(--bg-soft); }
+      .sec-head { display: flex; align-items: baseline; gap: 16px; margin-bottom: 34px; }
+      .sec-num {
+        font-size: 14px; font-weight: 800; color: var(--blue-bright);
+        letter-spacing: 0.12em; flex: none; transform: translateY(-2px);
+      }
+      .sec-head h2 { margin: 0; font-size: clamp(27px, 4vw, 36px); line-height: 1.3; font-weight: 800; color: var(--navy); }
+      @media (prefers-color-scheme: dark) { .sec-head h2 { color: #ffffff; } }
+      .sec-head::after { content: ""; flex: 1; height: 1px; background: var(--line); transform: translateY(-6px); }
+      .lead { font-size: 19px; line-height: 1.9; max-width: 72ch; margin: 0; }
+      .lead strong { color: var(--blue); }
+
+      /* What I do */
+      .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+      .do-card {
+        background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+        padding: 26px 24px 22px; box-shadow: var(--shadow);
+      }
+      .do-card .n {
+        font-size: 13px; font-weight: 800; letter-spacing: 0.14em; color: var(--blue-bright);
+        display: block; margin-bottom: 12px;
+      }
+      .do-card h3 { margin: 0 0 8px; font-size: 19px; line-height: 1.45; }
+      .do-card p { margin: 0; color: var(--ink-soft); font-size: 15.5px; line-height: 1.8; }
+
+      /* Two-column lists */
+      .split { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; }
+      .split h2 { font-size: clamp(24px, 3.4vw, 31px); }
+      ul.tick { list-style: none; margin: 0; padding: 0; }
+      ul.tick li {
+        position: relative; padding: 13px 0; padding-inline-start: 34px;
+        border-bottom: 1px solid var(--line); font-weight: 600; font-size: 16.5px;
+      }
+      ul.tick li:last-child { border-bottom: 0; }
+      ul.tick li::before {
+        content: ""; position: absolute; inset-inline-start: 2px; top: 50%;
+        width: 18px; height: 18px; transform: translateY(-50%);
+        border-radius: 50%; background: var(--bg-soft-2);
+      }
+      ul.tick li::after {
+        content: ""; position: absolute; inset-inline-start: 7.5px; top: 50%;
+        width: 7px; height: 7px; border-radius: 50%;
+        background: var(--blue-bright); transform: translateY(-50%);
+      }
+
+      /* Collaboration */
+      .chips { display: flex; flex-wrap: wrap; gap: 12px; margin: 0 0 26px; padding: 0; list-style: none; }
+      .chips li {
+        background: var(--card); border: 1px solid var(--line); border-radius: 999px;
+        padding: 10px 22px; font-weight: 700; font-size: 16px;
+      }
+      .note {
+        display: flex; gap: 14px; align-items: flex-start;
+        background: var(--bg-soft-2); border-radius: var(--radius);
+        padding: 20px 24px; color: var(--ink); font-size: 16px; max-width: 880px;
+      }
+      .note svg { flex: none; margin-top: 4px; }
+      .note p { margin: 0; }
+
+      /* Geography */
+      .geo { display: grid; grid-template-columns: 1.25fr 1fr; gap: 20px; }
+      .geo-panel { border-radius: var(--radius); padding: 32px 30px; }
+      .geo-panel.primary {
+        background: linear-gradient(140deg, var(--navy), #10406e); color: #fff;
+      }
+      .geo-panel.extended { background: var(--card); border: 1px solid var(--line); }
+      .geo-panel h3 { margin: 0 0 6px; font-size: 21px; }
+      .geo-panel .sub { margin: 0 0 22px; font-size: 15px; color: var(--on-navy-soft); }
+      .geo-panel.extended .sub { color: var(--ink-soft); }
+      .geo-panel ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+      .geo-panel li {
+        border-radius: 999px; padding: 8px 18px; font-weight: 700; font-size: 15.5px;
+      }
+      .geo-panel.primary li { background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.28); }
+      .geo-panel.extended li { background: var(--bg-soft); border: 1px solid var(--line); }
+
+      /* Approach */
+      .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; counter-reset: step; }
+      .step { position: relative; padding-top: 26px; }
+      .step::before {
+        content: ""; position: absolute; top: 8px; inset-inline: 0; height: 2px; background: var(--line);
+      }
+      .step .dot {
+        position: absolute; top: 0; inset-inline-start: 0;
+        width: 18px; height: 18px; border-radius: 50%;
+        background: var(--blue-bright); border: 4px solid var(--bg-soft);
+      }
+      section:not(.soft) .step .dot { border-color: var(--bg); }
+      .step h3 { margin: 10px 0 6px; font-size: 18px; }
+      .step p { margin: 0; color: var(--ink-soft); font-size: 15.5px; line-height: 1.8; }
+
+      /* Disclaimer */
+      .disclaimer {
+        border: 1px solid var(--line); border-radius: var(--radius);
+        padding: 30px 32px; background: var(--card);
+      }
+      .disclaimer h2 { margin: 0 0 14px; font-size: 21px; display: flex; align-items: center; gap: 12px; }
+      .disclaimer p { margin: 0; color: var(--ink-soft); font-size: 15.5px; line-height: 1.95; max-width: 92ch; }
+
+      /* Contact */
+      .contact {
+        background:
+          radial-gradient(620px 340px at 12% -20%, rgba(27,127,212,0.5), transparent 62%),
+          linear-gradient(135deg, var(--navy), #10406e);
+        color: #fff; text-align: center;
+      }
+      .contact h2 { margin: 0 0 14px; font-size: clamp(28px, 4.4vw, 40px); font-weight: 800; }
+      .contact p { margin: 0 auto 34px; color: var(--on-navy-soft); max-width: 56ch; font-size: 17px; }
+      .contact .mail {
+        display: inline-flex; align-items: center; gap: 12px;
+        background: #fff; color: var(--navy); text-decoration: none;
+        font-weight: 800; font-size: clamp(16px, 3.6vw, 21px);
+        padding: 16px 34px; border-radius: 999px; min-height: 56px;
+        direction: ltr; word-break: break-all;
+        transition: background 0.18s ease;
+      }
+      .contact .mail:hover { background: var(--bg-soft-2); }
+
+      footer {
+        padding: 30px 0 calc(30px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+        border-top: 1px solid var(--line);
+        color: var(--ink-soft); font-size: 14.5px;
+      }
+      .footer-in { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center; justify-content: space-between; }
+      .footer-in .f-brand { font-weight: 800; letter-spacing: 0.14em; color: var(--ink); }
+
+      /* ---------- Responsive ---------- */
+      @media (max-width: 920px) {
+        .grid-3 { grid-template-columns: repeat(2, 1fr); }
+        .steps { grid-template-columns: repeat(2, 1fr); }
+        nav.main { display: none; }
+        .lang-toggle { margin-inline-start: auto; }
+      }
+      @media (max-width: 640px) {
+        body { font-size: 16px; }
+        .wrap { width: calc(100% - 32px); }
+        section { padding: 52px 0; }
+        .hero-in { padding: 60px 0 56px; }
+        .grid-3, .split, .geo, .steps { grid-template-columns: 1fr; }
+        .split { gap: 44px; }
+        .sec-head { margin-bottom: 26px; }
+        .disclaimer { padding: 24px 22px; }
+        .geo-panel { padding: 26px 22px; }
+        .hero .cta-row .btn { flex: 1 1 auto; }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="wrap header-in">
+        <a class="brand" href="#top" dir="ltr">KRIM&nbsp;ALI<span class="dot">.</span></a>
+        <nav class="main" aria-label="Primary">
+          <a href="#ar-overview" data-nav="overview">نبذة مهنية</a>
+          <a href="#ar-what" data-nav="what">ماذا أقدم</a>
+          <a href="#ar-sectors" data-nav="sectors">القطاعات المستهدفة</a>
+          <a href="#ar-contact" data-nav="contact">تواصل</a>
+        </nav>
+        <div class="lang-toggle" role="group" aria-label="Language / اللغة">
+          <button type="button" id="btn-ar" aria-pressed="true">العربية</button>
+          <button type="button" id="btn-en" aria-pressed="false">English</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- ===================== العربية ===================== -->
+      <div id="lang-ar" lang="ar" dir="rtl">
+        <div class="hero">
+          <div class="wrap hero-in">
+            <p class="focus-line"><span>شراكات استراتيجية</span><span class="sep">|</span><span>أعمال دولية</span><span class="sep">|</span><span>أسواق الخليج</span></p>
+            <h1 dir="ltr" style="text-align:right">KRIM ALI</h1>
+            <p class="role">متخصص مستقل في الإدارة التجارية وتطوير الأعمال</p>
+            <div class="cta-row">
+              <a class="btn btn-solid" href="#ar-contact">تواصل معي</a>
+              <a class="btn btn-ghost" href="#ar-what">ماذا أقدم</a>
+            </div>
+          </div>
+        </div>
+
+        <section id="ar-overview">
+          <div class="wrap">
+            <div class="sec-head"><span class="sec-num">01</span><h2>نبذة مهنية</h2></div>
+            <p class="lead">أعمل <strong>بصفة مستقلة</strong> في مجال الإدارة التجارية وتطوير الأعمال، ولست تابعًا لأي جهة عمل أو شركة ولا أمثّل أيًّا منهما. يتركّز عملي على بناء شراكات تجارية واستثمارية عابرة للحدود، انطلاقًا من أسواق دول مجلس التعاون الخليجي وامتدادًا إلى أسواق دولية مختارة.</p>
+          </div>
+        </section>
+
+        <section id="ar-what" class="soft">
+          <div class="wrap">
+            <div class="sec-head"><span class="sec-num">02</span><h2>ماذا أقدم</h2></div>
+            <div class="grid-3">
+              <article class="do-card"><span class="n">01</span><h3>تحديد الشركاء والفرص</h3><p>رصد الشركاء التجاريين والاستثماريين المحتملين والفرص الملائمة لأهداف كل طرف.</p></article>
+              <article class="do-card"><span class="n">02</span><h3>التعارف والمناقشات الأولية</h3><p>تيسير التعارف بين الأطراف المعنية وإدارة الحوارات التمهيدية بصورة منظمة.</p></article>
+              <article class="do-card"><span class="n">03</span><h3>فرص السوق وهياكل التعاون</h3><p>استكشاف فرص السوق ودراسة صيغ التعاون الممكنة بين الأطراف.</p></article>
+              <article class="do-card"><span class="n">04</span><h3>التنسيق بين الأطراف</h3><p>التنسيق بين المستثمرين والشركات والمشغّلين والمورّدين خلال مراحل التعارف والتفاوض الأولي.</p></article>
+              <article class="do-card"><span class="n">05</span><h3>إشراك الشركاء ودخول الأسواق</h3><p>دعم التواصل مع الشركاء المحليين وتيسير خطوات دخول أسواق جديدة.</p></article>
+              <article class="do-card"><span class="n">06</span><h3>العلاقات العابرة للحدود</h3><p>بناء علاقات أعمال دولية مستدامة تربط بين الأسواق والقطاعات المختلفة.</p></article>
+            </div>
+          </div>
+        </section>
+
+        <section id="ar-sectors">
+          <div class="wrap split">
+            <div>
+              <div class="sec-head"><span class="sec-num">03</span><h2>مجالات الاختصاص</h2></div>
+              <ul class="tick">
+                <li>تطوير الأعمال</li>
+                <li>الشراكات الاستراتيجية</li>
+                <li>المشاريع الاستثمارية وتطوير الفرص</li>
+                <li>علاقات الأعمال الدولية</li>
+                <li>التنمية الصناعية</li>
+                <li>البنية التحتية والتعاون في المشاريع</li>
+                <li>التنسيق التجاري وتطوير الأسواق</li>
+              </ul>
+            </div>
+            <div>
+              <div class="sec-head"><span class="sec-num">04</span><h2>القطاعات المستهدفة</h2></div>
+              <ul class="tick">
+                <li>الاستثمار وتطوير المشاريع</li>
+                <li>الصناعة والتصنيع</li>
+                <li>البيئة وإعادة التدوير</li>
+                <li>الخدمات اللوجستية والتجارة الدولية</li>
+                <li>البنية التحتية والإنشاءات</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="soft">
+          <div class="wrap">
+            <div class="sec-head"><span class="sec-num">05</span><h2>نماذج التعاون</h2></div>
+            <ul class="chips">
+              <li>تفويضات تطوير الأعمال</li>
+              <li>التعارف الاستراتيجي</li>
+              <li>تيسير الشراكات</li>
+              <li>دعم دخول الأسواق</li>
+              <li>رصد فرص المشاريع</li>
+              <li>التنسيق التجاري</li>
+            </ul>
+            <div class="note">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke="#0f5fa8" stroke-width="2"/><path d="M12 11v5" stroke="#0f5fa8" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="8" r="1.4" fill="#0f5fa8"/></svg>
+              <p>تخضع جميع نماذج التعاون للمراجعة المستقلة والعناية الواجبة والاتفاق المتبادل، ولأي موافقات تنظيمية أو تعاقدية مطلوبة.</p>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <div class="wrap">
+            <div class="sec-head"><span class="sec-num">06</span><h2>النطاق الجغرافي</h2></div>
+            <div class="geo">
+              <div class="geo-panel primary">
+                <h3>التركيز الأساسي</h3>
+                <p class="sub">أسواق دول مجلس التعاون الخليجي</p>
+                <ul>
+                  <li>المملكة العربية السعودية</li>
+                  <li>الإمارات العربية المتحدة</li>
+                  <li>قطر</li>
+                  <li>الكويت</li>
+                  <li>البحرين</li>
+                  <li>عُمان</li>
+                </ul>
+              </div>
+              <div class="geo-panel extended">
+                <h3>الامتداد الدولي</h3>
+                <p class="sub">أسواق إضافية للتواصل وبناء العلاقات</p>
+                <ul>
+                  <li>أوروبا</li>
+                  <li>الصين</li>
+                  <li>آسيا على نطاق أوسع</li>
+                  <li>أستراليا</li>
+                  <li>كندا</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="soft">
+          <div class="wrap">
+            <div class="sec-head"><span class="sec-num">07</span><h2>منهجية العمل</h2></div>
+            <div class="steps">
+              <div class="step"><span class="dot"></span><h3>فهم الهدف</h3><p>تحديد أهداف كل طرف ومتطلباته قبل اتخاذ أي خطوة.</p></div>
+              <div class="step"><span class="dot"></span><h3>تقييم الملاءمة</h3><p>مراجعة مدى توافق الفرصة أو الشريك مع الأهداف والمعايير.</p></div>
+              <div class="step"><span class="dot"></span><h3>التعارف والحوار</h3><p>تيسير التعارف وإدارة المناقشات الأولية بين الأطراف.</p></div>
+              <div class="step"><span class="dot"></span><h3>تنسيق الخطوات التالية</h3><p>متابعة ما يُتفق عليه وتنسيقه بين الأطراف المعنية.</p></div>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <div class="wrap">
+            <div class="disclaimer">
+              <h2>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3z" stroke="#0f5fa8" stroke-width="2" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke="#0f5fa8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                إخلاء المسؤولية المهني
+              </h2>
+              <p>هذا الملف مخصّص للتعريف المهني والتواصل الأولي فقط، ولا يُعدّ عرضًا أو التزامًا أو توصية استثمارية، ولا مشورة مالية أو قانونية أو فنية، ولا يمنح أي صلاحية لإلزام أي طرف ثالث. ولا يُقصد به إنشاء أي تبعية لشركة أو وكالة أو تفويض أو تمثيل حصري، ما لم يُوثَّق ذلك صراحةً كتابةً.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="ar-contact" class="contact">
+          <div class="wrap">
+            <h2>تواصل</h2>
+            <p>للتعارف المهني والمناقشات الأولية حول فرص الشراكة والتعاون، يسعدني تلقّي رسالتكم عبر البريد الإلكتروني.</p>
+            <a class="mail" href="mailto:chairman15@hotmail.com">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" stroke="#0f5fa8" stroke-width="2"/><path d="M3 7l9 6 9-6" stroke="#0f5fa8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              chairman15@hotmail.com
+            </a>
+          </div>
+        </section>
+      </div>
+
+      <!-- ===================== English ===================== -->
+      <div id="lang-en" lang="en" dir="ltr" hidden>
+        <div class="hero">
+          <div class="wrap hero-in">
+            <p class="focus-line"><span>Strategic Partnerships</span><span class="sep">|</span><span>International Business</span><span class="sep">|</span><span>GCC Markets</span></p>
+            <h1>KRIM ALI</h1>
+            <p class="role">Independent Commercial &amp; Business Development Professional</p>
+            <div class="cta-row">
+              <a class="btn btn-solid" href="#en-contact">Get in Touch</a>
+              <a class="btn btn-ghost" href="#en-what">What I Do</a>
+            </div>
+          </div>
+        </div>
+
+        <section id="en-overview">
+          <div class="wrap">
+            <div class="sec-head"><span class="sec-num">01</span><h2>Professional Overview</h2></div>
+            <p class="lead">I work in an <strong>independent capacity</strong> in commercial management and business development, and I am not affiliated with or representing any employer or company. My work focuses on building cross-border commercial and investment partnerships, centred on the Gulf Cooperation Council (GCC) markets and extending to selected international markets.</p>
+          </div>
+        </section>
+
+        <section id="en-what" class="soft">
+          <div class="wrap">
+            <div class="sec-head"><span class="sec-num">02</span><h2>What I Do</h2></div>
+            <div class="grid-3">
+              <article class="do-card"><span class="n">01</span><h3>Identifying Partners &amp; Opportunities</h3><p>Identifying potential commercial and investment partners and opportunities aligned with each party&rsquo;s objectives.</p></article>
+              <article class="do-card"><span class="n">02</span><h3>Introductions &amp; Preliminary Discussions</h3><p>Facilitating introductions between relevant parties and managing preliminary discussions in an organised manner.</p></article>
+              <article class="do-card"><span class="n">03</span><h3>Market Opportunities &amp; Cooperation Structures</h3><p>Exploring market opportunities and assessing possible cooperation structures between parties.</p></article>
+              <article class="do-card"><span class="n">04</span><h3>Coordinating Between Parties</h3><p>Coordinating between investors, companies, operators and suppliers through the introduction and early negotiation stages.</p></article>
+              <article class="do-card"><span class="n">05</span><h3>Partner Engagement &amp; Market Entry</h3><p>Supporting engagement with local partners and facilitating the steps of entering new markets.</p></article>
+              <article class="do-card"><span class="n">06</span><h3>Cross-Border Relationships</h3><p>Building lasting international business relationships that connect markets and sectors.</p></article>
+            </div>
+          </div>
+        </section>
+
+        <section id="en-sectors">
+          <div class="wrap split">
+            <div>
+              <div class="sec-head"><span class="sec-num">03</span><h2>Areas of Specialization</h2></div>
+              <ul class="tick">
+                <li>Business Development</li>
+                <li>Strategic Partnerships</li>
+                <li>Investment Projects &amp; Opportunity Development</li>
+                <li>International Business Relations</li>
+                <li>Industrial Development</li>
+                <li>Infrastructure &amp; Project Collaboration</li>
+                <li>Commercial Coordination &amp; Market Development</li>
+              </ul>
+            </div>
+            <div>
+              <div class="sec-head"><span class="sec-num">04</span><h2>Target Sectors</h2></div>
+              <ul class="tick">
+                <li>Investment &amp; Project Development</li>
+                <li>Industry &amp; Manufacturing</li>
+                <li>Environment &amp; Recycling</li>
+                <li>Logistics &amp; International Trade</li>
+                <li>Infrastructure &amp; Construction</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="soft">
+          <div class="wrap">
+            <div class="sec-head"><span class="sec-num">05</span><h2>Collaboration Models</h2></div>
+            <ul class="chips">
+              <li>Business Development Mandates</li>
+              <li>Strategic Introductions</li>
+              <li>Partnership Facilitation</li>
+              <li>Market-Entry Support</li>
+              <li>Project Opportunity Sourcing</li>
+              <li>Commercial Coordination</li>
+            </ul>
+            <div class="note">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke="#0f5fa8" stroke-width="2"/><path d="M12 11v5" stroke="#0f5fa8" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="8" r="1.4" fill="#0f5fa8"/></svg>
+              <p>All collaboration models are subject to independent review, due diligence, mutual agreement, and any required regulatory or contractual approvals.</p>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <div class="wrap">
+            <div class="sec-head"><span class="sec-num">06</span><h2>Geographic Focus</h2></div>
+            <div class="geo">
+              <div class="geo-panel primary">
+                <h3>Primary Focus</h3>
+                <p class="sub">Gulf Cooperation Council (GCC) markets</p>
+                <ul>
+                  <li>Saudi Arabia</li>
+                  <li>United Arab Emirates</li>
+                  <li>Qatar</li>
+                  <li>Kuwait</li>
+                  <li>Bahrain</li>
+                  <li>Oman</li>
+                </ul>
+              </div>
+              <div class="geo-panel extended">
+                <h3>Extended Reach</h3>
+                <p class="sub">Additional markets for outreach and relationship building</p>
+                <ul>
+                  <li>Europe</li>
+                  <li>China</li>
+                  <li>Wider Asia</li>
+                  <li>Australia</li>
+                  <li>Canada</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="soft">
+          <div class="wrap">
+            <div class="sec-head"><span class="sec-num">07</span><h2>Professional Approach</h2></div>
+            <div class="steps">
+              <div class="step"><span class="dot"></span><h3>Understand the Objective</h3><p>Clarifying each party&rsquo;s goals and requirements before any step is taken.</p></div>
+              <div class="step"><span class="dot"></span><h3>Assess the Fit</h3><p>Reviewing how well an opportunity or partner aligns with the objectives and criteria.</p></div>
+              <div class="step"><span class="dot"></span><h3>Introduce &amp; Discuss</h3><p>Facilitating introductions and managing preliminary discussions between the parties.</p></div>
+              <div class="step"><span class="dot"></span><h3>Coordinate Next Steps</h3><p>Following up on what is agreed and coordinating it between the parties concerned.</p></div>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <div class="wrap">
+            <div class="disclaimer">
+              <h2>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3z" stroke="#0f5fa8" stroke-width="2" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke="#0f5fa8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Professional Disclaimer
+              </h2>
+              <p>This profile is for professional introduction and preliminary networking only. It is not an offer, a commitment, an investment recommendation, or financial, legal or technical advice, and it does not confer any authority to bind any third party. No company affiliation, agency, mandate or exclusive representation is implied, unless expressly documented in writing.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="en-contact" class="contact">
+          <div class="wrap">
+            <h2>Contact</h2>
+            <p>For professional introductions and preliminary discussions about partnership and cooperation opportunities, I welcome your email.</p>
+            <a class="mail" href="mailto:chairman15@hotmail.com">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" stroke="#0f5fa8" stroke-width="2"/><path d="M3 7l9 6 9-6" stroke="#0f5fa8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              chairman15@hotmail.com
+            </a>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      <div class="wrap footer-in">
+        <span class="f-brand" dir="ltr">KRIM ALI</span>
+        <span id="footer-note">© 2026 — جميع الحقوق محفوظة</span>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        var navLabels = {
+          ar: { overview: "نبذة مهنية", what: "ماذا أقدم", sectors: "القطاعات المستهدفة", contact: "تواصل" },
+          en: { overview: "Overview", what: "What I Do", sectors: "Target Sectors", contact: "Contact" }
+        };
+        var footerNotes = {
+          ar: "© 2026 — جميع الحقوق محفوظة",
+          en: "© 2026 — All rights reserved"
+        };
+        var titles = {
+          ar: "KRIM ALI — تطوير الأعمال والشراكات الاستراتيجية",
+          en: "KRIM ALI — Business Development & Strategic Partnerships"
+        };
+        function setLang(lang) {
+          var isAr = lang === "ar";
+          document.documentElement.lang = lang;
+          document.documentElement.dir = isAr ? "rtl" : "ltr";
+          document.title = titles[lang];
+          document.getElementById("lang-ar").hidden = !isAr;
+          document.getElementById("lang-en").hidden = isAr;
+          document.getElementById("btn-ar").setAttribute("aria-pressed", String(isAr));
+          document.getElementById("btn-en").setAttribute("aria-pressed", String(!isAr));
+          document.getElementById("footer-note").textContent = footerNotes[lang];
+          var links = document.querySelectorAll("nav.main a[data-nav]");
+          for (var i = 0; i < links.length; i++) {
+            var key = links[i].getAttribute("data-nav");
+            links[i].textContent = navLabels[lang][key];
+            links[i].setAttribute("href", "#" + lang + "-" + key);
+          }
+          window.scrollTo(0, 0);
+        }
+        document.getElementById("btn-ar").addEventListener("click", function () { setLang("ar"); });
+        document.getElementById("btn-en").addEventListener("click", function () { setLang("en"); });
+      })();
+    </script>
+  </body>
+</html>
