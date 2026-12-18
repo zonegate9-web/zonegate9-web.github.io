@@ -252,7 +252,9 @@
         margin: 22px auto 0; text-align: center; color: var(--ink-soft);
         font-size: 15px; max-width: 78ch;
       }
-      .opp-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+      .opp-subhead { margin: 0 0 22px; font-size: 22px; line-height: 1.45; }
+      .opp-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; align-items: stretch; }
+      .opp-source { margin: 0 0 22px; color: var(--ink-soft); font-size: 14px; line-height: 1.75; }
       .opp-card {
         background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
         padding: 26px 24px 24px; box-shadow: var(--shadow);
@@ -271,7 +273,7 @@
         display: flex; gap: 10px; padding: 9px 0; border-top: 1px solid var(--line);
         font-size: 15px;
       }
-      .opp-meta dt { color: var(--ink-soft); font-weight: 600; flex: none; min-width: 86px; }
+      .opp-meta dt { color: var(--ink-soft); font-weight: 600; flex: none; min-width: 122px; }
       .opp-meta dd { margin: 0; font-weight: 700; }
       .opp-cta {
         margin-top: auto; display: inline-flex; align-items: center; justify-content: center;
@@ -422,28 +424,35 @@
         <section id="ar-opportunities" class="soft">
           <div class="wrap">
             <div class="sec-head"><span class="sec-num">05</span><h2>فرص استثمارية</h2></div>
-            <!--
-              لإضافة فرصة: احذف كتلة .opp-empty أدناه، وأضف بطاقة لكل فرصة داخل
-              <div class="opp-grid"> ... </div> بهذا القالب:
-
+            <h3 class="opp-subhead">الفرص المتاحة حاليًا</h3>
+            <div class="opp-grid">
               <article class="opp-card">
-                <span class="opp-status">الحالة: متاحة للتعارف الأولي</span>
-                <h3>عنوان الفرصة</h3>
-                <p class="opp-summary">ملخص قصير للفرصة دون أرقام أو تفاصيل حساسة.</p>
+                <span class="opp-status">متاحة للتعارف الأولي</span>
+                <h3>مصنع إنتاج الورق من الحجر الصخري — الرياض</h3>
+                <p class="opp-summary">فرصة لإنشاء مصنع لإنتاج الورق من الحجر الصخري في الرياض، يُقدَّم المشروع بوصفه الأول من نوعه في الشرق الأوسط.</p>
                 <dl class="opp-meta">
-                  <div><dt>القطاع</dt><dd>...</dd></div>
-                  <div><dt>الدولة</dt><dd>...</dd></div>
-                  <div><dt>المطلوب</dt><dd>شريك / مستثمر ...</dd></div>
+                  <div><dt>القطاع</dt><dd>الصناعة والتصنيع</dd></div>
+                  <div><dt>الموقع</dt><dd>الرياض، المملكة العربية السعودية</dd></div>
+                  <div><dt>المطلوب</dt><dd>شركاء صناعيون ومستثمرون</dd></div>
                 </dl>
-                <a class="opp-cta" href="mailto:chairman15@hotmail.com">تواصل بخصوص هذه الفرصة</a>
+                <a class="opp-cta" href="mailto:chairman15@hotmail.com?subject=%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%81%D8%B1%D8%B5%D8%A9%3A%20%D9%85%D8%B5%D9%86%D8%B9%20%D8%A5%D9%86%D8%AA%D8%A7%D8%AC%20%D8%A7%D9%84%D9%88%D8%B1%D9%82%20%D9%85%D9%86%20%D8%A7%D9%84%D8%AD%D8%AC%D8%B1%20%D8%A7%D9%84%D8%B5%D8%AE%D8%B1%D9%8A%20%E2%80%94%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6">تواصل بخصوص هذه الفرصة</a>
               </article>
-            -->
-            <div class="opp-empty">
-              <div class="opp-icon">
-                <svg width="30" height="30" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2" stroke="#0f5fa8" stroke-width="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" stroke="#0f5fa8" stroke-width="2"/><path d="M3 13h18" stroke="#0f5fa8" stroke-width="2"/></svg>
-              </div>
-              <h3>الفرص المتاحة حاليًا</h3>
-              <a class="btn btn-solid" href="mailto:chairman15@hotmail.com?subject=%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%81%D8%B1%D8%B5%20%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D9%8A%D8%A9">الاستفسار عبر البريد الإلكتروني</a>
+              <article class="opp-card">
+                <span class="opp-status">متاحة للتعارف الأولي</span>
+                <h3>مرفق خطوط فرز النفايات البلدية الصلبة التجارية والإدارية — الدمام</h3>
+                <p class="opp-summary">منشأة استعادة ميكانيكية لمعالجة النفايات البلدية الصلبة التجارية والإدارية الناتجة في مدينة الدمام، وتشمل الخبر والقطيف وبقيق.</p>
+                <dl class="opp-meta">
+                  <div><dt>القطاع</dt><dd>البيئة وإعادة التدوير</dd></div>
+                  <div><dt>الموقع</dt><dd>الدمام، المملكة العربية السعودية</dd></div>
+                  <div><dt>مدة الاستثمار</dt><dd>10 سنوات</dd></div>
+                  <div><dt>الطاقة الاستيعابية</dt><dd><span dir="ltr">1,162,560</span> طن/سنويًا</dd></div>
+                  <div><dt>مساحة الموقع</dt><dd><span dir="ltr">500,000</span> متر مربع</dd></div>
+                  <div><dt>التقنية</dt><dd>خطوط فرز النفايات الصلبة التجارية والإدارية</dd></div>
+                  <div><dt>المطلوب</dt><dd>مشغّلون وشركاء في إدارة وتدوير النفايات ومستثمرون</dd></div>
+                </dl>
+                <p class="opp-source">وفق الإعلان الرسمي لوزارة البلديات والإسكان والمركز الوطني لإدارة النفايات (موان) عبر بوابة فرص، وتخضع الفرصة للشروط والمواعيد الرسمية للتقديم. يقتصر دوري على التعريف والتنسيق، ولا أمثّل الوزارة أو موان.</p>
+                <a class="opp-cta" href="mailto:chairman15@hotmail.com?subject=%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%81%D8%B1%D8%B5%D8%A9%3A%20%D9%85%D8%B1%D9%81%D9%82%20%D8%AE%D8%B7%D9%88%D8%B7%20%D9%81%D8%B1%D8%B2%20%D8%A7%D9%84%D9%86%D9%81%D8%A7%D9%8A%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A8%D9%84%D8%AF%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B5%D9%84%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9%20%D9%88%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D9%8A%D8%A9%20%E2%80%94%20%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D9%85">تواصل بخصوص هذه الفرصة</a>
+              </article>
             </div>
             <p class="opp-note">تُعرض الفرص في هذا القسم للتعريف الأولي فقط، وتخضع للمراجعة المستقلة والعناية الواجبة والاتفاقات المكتوبة بين الأطراف المعنية.</p>
           </div>
@@ -600,28 +609,35 @@
         <section id="en-opportunities" class="soft">
           <div class="wrap">
             <div class="sec-head"><span class="sec-num">05</span><h2>Investment Opportunities</h2></div>
-            <!--
-              To add an opportunity: remove the .opp-empty block below and add one
-              card per opportunity inside <div class="opp-grid"> ... </div>:
-
+            <h3 class="opp-subhead">Currently Available Opportunities</h3>
+            <div class="opp-grid">
               <article class="opp-card">
-                <span class="opp-status">Status: Open for preliminary introduction</span>
-                <h3>Opportunity title</h3>
-                <p class="opp-summary">Short summary, without figures or sensitive detail.</p>
+                <span class="opp-status">Open for preliminary introduction</span>
+                <h3>Rock Stone Paper Manufacturing Plant — Riyadh</h3>
+                <p class="opp-summary">An opportunity to establish a plant producing paper from rock stone in Riyadh, presented as the first of its kind in the Middle East.</p>
                 <dl class="opp-meta">
-                  <div><dt>Sector</dt><dd>...</dd></div>
-                  <div><dt>Country</dt><dd>...</dd></div>
-                  <div><dt>Seeking</dt><dd>Partner / investor ...</dd></div>
+                  <div><dt>Sector</dt><dd>Industry &amp; Manufacturing</dd></div>
+                  <div><dt>Location</dt><dd>Riyadh, Saudi Arabia</dd></div>
+                  <div><dt>Seeking</dt><dd>Industrial partners and investors</dd></div>
                 </dl>
-                <a class="opp-cta" href="mailto:chairman15@hotmail.com">Enquire About This Opportunity</a>
+                <a class="opp-cta" href="mailto:chairman15@hotmail.com?subject=Enquiry%3A%20Rock%20Stone%20Paper%20Manufacturing%20Plant%20%E2%80%94%20Riyadh">Enquire About This Opportunity</a>
               </article>
-            -->
-            <div class="opp-empty">
-              <div class="opp-icon">
-                <svg width="30" height="30" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2" stroke="#0f5fa8" stroke-width="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" stroke="#0f5fa8" stroke-width="2"/><path d="M3 13h18" stroke="#0f5fa8" stroke-width="2"/></svg>
-              </div>
-              <h3>Currently Available Opportunities</h3>
-              <a class="btn btn-solid" href="mailto:chairman15@hotmail.com?subject=Investment%20Opportunity%20Enquiry">Enquire by Email</a>
+              <article class="opp-card">
+                <span class="opp-status">Open for preliminary introduction</span>
+                <h3>Commercial &amp; Administrative Municipal Solid Waste Sorting Facility — Dammam</h3>
+                <p class="opp-summary">A mechanical recovery facility processing commercial and administrative municipal solid waste generated in Dammam, also covering Al Khobar, Qatif and Buqaiq.</p>
+                <dl class="opp-meta">
+                  <div><dt>Sector</dt><dd>Environment &amp; Recycling</dd></div>
+                  <div><dt>Location</dt><dd>Dammam, Saudi Arabia</dd></div>
+                  <div><dt>Investment term</dt><dd>10 years</dd></div>
+                  <div><dt>Capacity</dt><dd>1,162,560 tonnes/year</dd></div>
+                  <div><dt>Site area</dt><dd>500,000 m²</dd></div>
+                  <div><dt>Technology</dt><dd>Commercial and administrative solid waste sorting lines</dd></div>
+                  <div><dt>Seeking</dt><dd>Waste management operators, recycling partners and investors</dd></div>
+                </dl>
+                <p class="opp-source">Per the official announcement by the Ministry of Municipalities and Housing and MWAN (National Center for Waste Management) via the Furas gate, and subject to the official terms and application deadlines. My role is introduction and coordination only; I do not represent the Ministry or MWAN.</p>
+                <a class="opp-cta" href="mailto:chairman15@hotmail.com?subject=Enquiry%3A%20Commercial%20%26%20Administrative%20Municipal%20Solid%20Waste%20Sorting%20Facility%20%E2%80%94%20Dammam">Enquire About This Opportunity</a>
+              </article>
             </div>
             <p class="opp-note">Opportunities shown in this section are for preliminary introduction only and remain subject to independent review, due diligence and written agreements between the parties concerned.</p>
           </div>
