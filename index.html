@@ -331,6 +331,9 @@
         transition: background 0.18s ease;
       }
       .contact .mail:hover { background: var(--bg-soft-2); }
+      .newsletter-cta { margin-top: 42px; padding-top: 34px; border-top: 1px solid rgba(255,255,255,0.18); }
+      .newsletter-cta h3 { margin: 0 0 10px; font-size: clamp(21px, 3.4vw, 27px); font-weight: 800; }
+      .newsletter-cta p { margin-bottom: 22px; }
 
       footer {
         padding: 30px 0 calc(30px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
@@ -371,6 +374,7 @@
           <a href="#ar-sectors" data-nav="sectors">القطاعات المستهدفة</a>
           <a href="#ar-opportunities" data-nav="opportunities">فرص استثمارية</a>
           <a href="#ar-articles" data-nav="articles">مقالات</a>
+          <a href="https://krim-ali.kit.com/newsletter" data-nav="newsletter" target="_blank" rel="noopener">نشرة</a>
           <a href="#ar-contact" data-nav="contact">تواصل</a>
         </nav>
         <div class="lang-toggle" role="group" aria-label="Language / اللغة">
@@ -615,6 +619,11 @@
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" stroke="#0f5fa8" stroke-width="2"/><path d="M3 7l9 6 9-6" stroke="#0f5fa8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
               chairman15@hotmail.com
             </a>
+            <div class="newsletter-cta">
+              <h3>نشرة «فرص الخليج وتطوير الأعمال»</h3>
+              <p>نشرة عملية ومختصرة عن فرص الاستثمار والشراكات في أسواق الخليج، وأدوات تطوير الأعمال للشركات الصغيرة والمتوسطة.</p>
+              <a class="btn btn-solid" href="https://krim-ali.kit.com/newsletter" target="_blank" rel="noopener">اشترك مجانًا في النشرة</a>
+            </div>
           </div>
         </section>
       </div>
@@ -853,6 +862,11 @@
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" stroke="#0f5fa8" stroke-width="2"/><path d="M3 7l9 6 9-6" stroke="#0f5fa8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
               chairman15@hotmail.com
             </a>
+            <div class="newsletter-cta">
+              <h3>Gulf Opportunities &amp; Business Development Newsletter</h3>
+              <p>A practical, concise newsletter on investment and partnership opportunities in Gulf markets, and business development tools for small and medium-sized companies.</p>
+              <a class="btn btn-solid" href="https://krim-ali.kit.com/newsletter" target="_blank" rel="noopener">Subscribe Free</a>
+            </div>
           </div>
         </section>
       </div>
@@ -868,8 +882,8 @@
     <script>
       (function () {
         var navLabels = {
-          ar: { overview: "نبذة مهنية", what: "ماذا أقدم", sectors: "القطاعات المستهدفة", opportunities: "فرص استثمارية", articles: "مقالات", contact: "تواصل" },
-          en: { overview: "Overview", what: "What I Do", sectors: "Target Sectors", opportunities: "Opportunities", articles: "Articles", contact: "Contact" }
+          ar: { overview: "نبذة مهنية", what: "ماذا أقدم", sectors: "القطاعات المستهدفة", opportunities: "فرص استثمارية", articles: "مقالات", newsletter: "نشرة", contact: "تواصل" },
+          en: { overview: "Overview", what: "What I Do", sectors: "Target Sectors", opportunities: "Opportunities", articles: "Articles", newsletter: "Newsletter", contact: "Contact" }
         };
         var footerNotes = {
           ar: "© 2026 — جميع الحقوق محفوظة",
@@ -893,7 +907,7 @@
           for (var i = 0; i < links.length; i++) {
             var key = links[i].getAttribute("data-nav");
             links[i].textContent = navLabels[lang][key];
-            links[i].setAttribute("href", "#" + lang + "-" + key);
+            if (key !== "newsletter") { links[i].setAttribute("href", "#" + lang + "-" + key); }
           }
           window.scrollTo(0, 0);
         }
