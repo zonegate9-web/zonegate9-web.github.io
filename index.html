@@ -289,6 +289,22 @@
       }
       .opp-cta:hover { background: var(--blue-bright); }
 
+
+      /* Articles */
+      .articles { display: grid; gap: 24px; }
+      .article-card {
+        background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+        box-shadow: var(--shadow); padding: 36px 38px 30px;
+      }
+      .article-card h3 { margin: 0 0 18px; font-size: clamp(22px, 3vw, 28px); line-height: 1.45; color: var(--navy); }
+      @media (prefers-color-scheme: dark) { .article-card h3 { color: #ffffff; } }
+      .article-card p { margin: 0 0 16px; color: var(--ink-soft); font-size: 16.5px; line-height: 1.95; max-width: 92ch; }
+      .article-card ol { margin: 0 0 18px; padding-inline-start: 24px; color: var(--ink-soft); font-size: 16.5px; line-height: 1.95; max-width: 92ch; }
+      .article-card li { margin-bottom: 10px; }
+      .article-card strong { color: var(--ink); }
+      .article-tags { color: var(--blue); font-weight: 700; }
+      @media (max-width: 640px) { .article-card { padding: 26px 22px 20px; } }
+
       /* Disclaimer */
       .disclaimer {
         border: 1px solid var(--line); border-radius: var(--radius);
@@ -354,6 +370,7 @@
           <a href="#ar-what" data-nav="what">ماذا أقدم</a>
           <a href="#ar-sectors" data-nav="sectors">القطاعات المستهدفة</a>
           <a href="#ar-opportunities" data-nav="opportunities">فرص استثمارية</a>
+          <a href="#ar-articles" data-nav="articles">مقالات</a>
           <a href="#ar-contact" data-nav="contact">تواصل</a>
         </nav>
         <div class="lang-toggle" role="group" aria-label="Language / اللغة">
@@ -549,6 +566,43 @@
                 إخلاء المسؤولية المهني
               </h2>
               <p>هذا الملف مخصّص للتعريف المهني والتواصل الأولي فقط، ولا يُعدّ عرضًا أو التزامًا أو توصية استثمارية، ولا مشورة مالية أو قانونية أو فنية، ولا يمنح أي صلاحية لإلزام أي طرف ثالث. ولا يُقصد به إنشاء أي تبعية لشركة أو وكالة أو تفويض أو تمثيل حصري، ما لم يُوثَّق ذلك صراحةً كتابةً.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="ar-articles">
+          <div class="wrap">
+            <div class="sec-head"><span class="sec-num">09</span><h2>مقالات</h2></div>
+            <div class="articles">
+              <article class="article-card" id="ar-article-saudi-opportunity">
+                <h3>كيف تقرأ فرصة استثمارية سعودية قبل ما تتحمس لها؟</h3>
+                <p>كل أسبوع تصلني فرص مكتوبة بحماس كبير وأرقام أكبر. المشكلة ليست في الحماس، بل في ترتيب الأسئلة. قبل أي نقاش عن العائد أو الشراكة، اسأل خمسة أسئلة:</p>
+                <ol>
+                  <li><strong>من الجهة الطارحة؟</strong> إعلان رسمي من جهة حكومية أو منصة معتمدة شيء، ومنشور متداول بلا مصدر شيء آخر.</li>
+                  <li><strong>ما حالة الفرصة بالضبط؟</strong> معلنة، أم مفتوحة للتقديم، أم في مرحلة تأهيل؟ الفرق بينها يغيّر كل خطواتك التالية.</li>
+                  <li><strong>ما الموعد الرسمي؟</strong> إذا كان موعد التقديم غير مذكور في الإعلان، قل ذلك صراحة. «جارٍ تأكيد الموعد من الجهة الطارحة» جملة صغيرة تحمي مصداقيتك أمام أي شريك.</li>
+                  <li><strong>ما حجم المشروع الحقيقي؟</strong> المساحة والطاقة والمدة تحدد نوع الشريك المطلوب: مشغّل، شريك فني، أم مورّد نظام. مشروع بطاقة تتجاوز مليون طن سنويًا لا يبحث عن شركة صغيرة، بل عن تحالف.</li>
+                  <li><strong>ما الدور المطلوب منك أو من شريكك؟</strong> تعريف وتنسيق، تشغيل، تمويل، أم تقنية؟ من لا يعرف دوره لا يستطيع تسعيره ولا التفاوض عليه.</li>
+                </ol>
+                <p>مثال عملي: فرص تدوير أُعلنت رسميًا في السعودية هذا الشهر بأرقام واضحة للمساحة والطاقة والمدة، لكن موعد التقديم لم يُذكر في الإعلان. القراءة الصحيحة ليست «فرصة ضائعة» ولا «فرصة مضمونة»، بل: فرصة معلنة تستحق تجهيز الشركاء الآن، مع تأكيد الموعد رسميًا قبل أي التزام.</p>
+                <p>هذا تعريف ومعلومات عامة، وليس توصية استثمارية. أي قرار يحتاج مراجعة مستقلة وعناية واجبة.</p>
+                <p>إذا أردت قائمة الفحص هذه في صفحة واحدة تستخدمها مع كل فرصة، اكتب «فرصة» في التعليقات أو راسلني، وسأرسلها لك. وتجد الفرص التي أتابعها على موقعي: <a href="https://zonegate9-web.github.io/">https://zonegate9-web.github.io/</a></p>
+                <p class="article-tags">#تطوير_الأعمال #السعودية #الشراكات #فرص_استثمارية</p>
+              </article>
+              <article class="article-card" id="ar-article-partnership">
+                <h3>الشراكة الناجحة تبدأ قبل الاجتماع الأول</h3>
+                <p>كثير من الشركات تطلب اجتماعًا مع شريك خليجي محتمل، ثم تكتشف في الاجتماع أنها لا تستطيع الإجابة عن أبسط الأسئلة: من أنتم؟ ما الذي نفذتموه فعلًا؟ وما الدور الذي تقترحونه بالضبط؟</p>
+                <p>قبل أن تخاطب أي شريك، جهّز ثلاثة أشياء:</p>
+                <ol>
+                  <li><strong>ملف تعريفي في صفحة واحدة.</strong> من أنت، ماذا تقدم، أين تعمل، وكيف يتواصل معك الطرف الآخر. صفحة واحدة واضحة أقوى من عرض تقديمي من أربعين شريحة لا يقرأه أحد.</li>
+                  <li><strong>دليل قدرة واحد على الأقل.</strong> مشروع منفذ، منشأة تعمل، عميل مرجعي، أو رقم موثق من مصدر رسمي. الشركاء لا يشترون الوعود، بل يقللون المخاطر.</li>
+                  <li><strong>دور مقترح واضح.</strong> هل تدخل مشغّلًا، شريكًا فنيًا، مورّدًا، أم مستثمرًا؟ وما الخطوة التالية الصغيرة التي تطلبها الآن: مكالمة تعريف، مراجعة ملخص، أم زيارة منشأة؟</li>
+                </ol>
+                <p>وأخطاء تقتل الرد من أول رسالة: عرض عام يصلح لأي شركة، طلب التزام كبير قبل أي تعارف، وأرقام بلا مصدر أو حالة رسمية غير دقيقة.</p>
+                <p>الاجتماع الأول الناجح ليس الذي تتكلم فيه أكثر، بل الذي يخرج منه الطرف الآخر فاهمًا دورك وخطوتك التالية.</p>
+                <p>إذا كنت تجهز ملفك التعريفي لمخاطبة شركاء في الخليج وأردت رأيًا سريعًا في وضوحه، راسلني وسأراجعه معك في مكالمة تعريف قصيرة.</p>
+                <p class="article-tags">#الشراكات #تطوير_الأعمال #أسواق_الخليج</p>
+              </article>
             </div>
           </div>
         </section>
@@ -754,6 +808,43 @@
           </div>
         </section>
 
+        <section id="en-articles">
+          <div class="wrap">
+            <div class="sec-head"><span class="sec-num">09</span><h2>Articles</h2></div>
+            <div class="articles">
+              <article class="article-card" id="en-article-saudi-opportunity">
+                <h3>How to Read a Saudi Investment Opportunity Before Getting Excited About It</h3>
+                <p>Every week I receive opportunities written with great enthusiasm and even bigger numbers. The problem is not the enthusiasm; it is the order of the questions. Before any discussion of returns or partnership, ask five questions:</p>
+                <ol>
+                  <li><strong>Who is offering it?</strong> An official announcement from a government body or an accredited platform is one thing; a circulating post with no source is quite another.</li>
+                  <li><strong>What exactly is the opportunity&rsquo;s status?</strong> Announced, open for submission, or in a qualification stage? The difference changes every next step you take.</li>
+                  <li><strong>What is the official deadline?</strong> If the submission deadline is not stated in the announcement, say so plainly. &ldquo;The deadline is being confirmed with the offering authority&rdquo; is a small sentence that protects your credibility with any partner.</li>
+                  <li><strong>How big is the project really?</strong> Area, capacity and term determine the kind of partner required: an operator, a technical partner, or a system supplier. A project with capacity exceeding one million tonnes a year is not looking for a small company; it is looking for a consortium.</li>
+                  <li><strong>What role is required of you or your partner?</strong> Introduction and coordination, operation, financing, or technology? Whoever does not know their role cannot price it or negotiate it.</li>
+                </ol>
+                <p>A practical example: recycling opportunities were officially announced in Saudi Arabia this month with clear figures for area, capacity and term, but no submission deadline was stated in the announcement. The correct reading is neither &ldquo;a lost opportunity&rdquo; nor &ldquo;a guaranteed opportunity&rdquo;, but rather: an announced opportunity worth preparing partners for now, while confirming the deadline officially before any commitment.</p>
+                <p>This is general information and an introduction only, not an investment recommendation. Any decision requires independent review and due diligence.</p>
+                <p>If you would like this checklist on a single page to use with every opportunity, write &ldquo;opportunity&rdquo; in the comments or message me, and I will send it to you. You can find the opportunities I follow on my website: <a href="https://zonegate9-web.github.io/">https://zonegate9-web.github.io/</a></p>
+                <p class="article-tags">#BusinessDevelopment #SaudiArabia #Partnerships #InvestmentOpportunities</p>
+              </article>
+              <article class="article-card" id="en-article-partnership">
+                <h3>A Successful Partnership Starts Before the First Meeting</h3>
+                <p>Many companies request a meeting with a potential Gulf partner, then discover during the meeting that they cannot answer the simplest questions: Who are you? What have you actually delivered? And what role exactly are you proposing?</p>
+                <p>Before approaching any partner, prepare three things:</p>
+                <ol>
+                  <li><strong>A one-page company profile.</strong> Who you are, what you offer, where you operate, and how the other party can contact you. One clear page is stronger than a forty-slide presentation that nobody reads.</li>
+                  <li><strong>At least one proof of capability.</strong> A delivered project, an operating facility, a reference client, or a figure documented from an official source. Partners do not buy promises; they reduce risk.</li>
+                  <li><strong>A clear proposed role.</strong> Are you coming in as an operator, a technical partner, a supplier, or an investor? And what is the small next step you are asking for now: an introductory call, a review of a summary, or a facility visit?</li>
+                </ol>
+                <p>And mistakes that kill the reply from the first message: a generic pitch that could suit any company, asking for a major commitment before any introduction, and figures with no source or an inaccurate official status.</p>
+                <p>A successful first meeting is not the one where you talk the most, but the one the other party leaves understanding your role and your next step.</p>
+                <p>If you are preparing your company profile to approach partners in the Gulf and would like a quick view on its clarity, message me and I will review it with you in a short introductory call.</p>
+                <p class="article-tags">#Partnerships #BusinessDevelopment #GulfMarkets</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
         <section id="en-contact" class="contact">
           <div class="wrap">
             <h2>Contact</h2>
@@ -777,8 +868,8 @@
     <script>
       (function () {
         var navLabels = {
-          ar: { overview: "نبذة مهنية", what: "ماذا أقدم", sectors: "القطاعات المستهدفة", opportunities: "فرص استثمارية", contact: "تواصل" },
-          en: { overview: "Overview", what: "What I Do", sectors: "Target Sectors", opportunities: "Opportunities", contact: "Contact" }
+          ar: { overview: "نبذة مهنية", what: "ماذا أقدم", sectors: "القطاعات المستهدفة", opportunities: "فرص استثمارية", articles: "مقالات", contact: "تواصل" },
+          en: { overview: "Overview", what: "What I Do", sectors: "Target Sectors", opportunities: "Opportunities", articles: "Articles", contact: "Contact" }
         };
         var footerNotes = {
           ar: "© 2026 — جميع الحقوق محفوظة",
